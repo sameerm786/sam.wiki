@@ -5,12 +5,12 @@
 
 bring your
 * studs shoes
-* water bottles
+* water bottle
 ![CR7](https://i.pinimg.com/originals/66/a0/64/66a0643cf63dbfbf179b676a06f8845e.jpg)
 ![football with friends](https://github.com/sameerm786/sam/blob/main/IMG_20201104_144553.jpg)
 
 |SL.No|PLACE|DAY|TIME|
-|-----|-----|---|----|
+|-----|-----|---|-|
 |1|COLLEGE GROUND|SUNDAY|15:30|
 |2|AREA GROUND|SATURDAY|22:00|
 |3|RAILWAY GROUNG|WEDNESDAY|5:30|
